@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-brand {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 30px !important;
+}
+
+.fa-brands {
+    font-size: 30px;
+}
+.navbar {
+    background-color: rgb(238, 241, 241);
+    margin-bottom: 0 !important;
+    
+}
+
+.nav-link {
+    font-size: 18px !important ;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: all 0.3s ease ,color 0.3s;
+    margin: 0 20px;
+}
+
+.nav-link:hover{
+    transform: scale(1.1);
+    color: rgb(40, 161, 40) !important;
+
+}
+
+#carouselExample{
+    margin-top: 20px !important;
+}
+
+.carousel {
+    margin-top: 10% !important;
+}
+
+.carousel-caption{
+    /* padding: 10px 25px;
+    margin-top: 80px !important;
+    margin-left: 50%; */
+    bottom: 160px !important;
+    text-align: center;
+    margin-left: 550px !important;
+    
+    
+}
+
+.shop-btn {
+    margin-top: 10px !important;
+    background-color: transparent !important;
+    width: 50%;
+    color: white !important;
+    transition: all 0.3s linear !important;
+}
+
+.shop-btn:hover{
+    background-color: white !important;
+    color: black !important;
+}
+
+
+.carousel-item img {
+    height: 90vh;
+    object-fit: fill;
+
+}
+
+
+
+.main {
+    margin-top: 100px !important ;
+    margin-left: 20px !important;
+}
+
+.text {
+    color: black;
+    font-size: 45px !important;
+    margin-bottom: 50px !important;
+}
+
